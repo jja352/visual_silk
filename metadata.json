@@ -1,0 +1,6 @@
+{
+  "name": "Satinade — The Silk Room",
+  "description": "A first-person 3D curved couture art-print gallery passage featuring archival fashion sketches, framed prints, and a curated shopping experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
